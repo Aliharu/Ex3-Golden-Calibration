@@ -1,8 +1,15 @@
-2024/07/24-20:01:17.201 c84 Recovering log #2756
-2024/07/24-20:01:17.208 c84 Delete type=0 #2756
-2024/07/24-20:01:17.208 c84 Delete type=3 #2754
-2024/07/24-20:15:02.931 114 Level-0 table #2761: started
-2024/07/24-20:15:02.931 114 Level-0 table #2761: 0 bytes OK
-2024/07/24-20:15:02.936 114 Delete type=0 #2759
-2024/07/24-20:15:02.969 114 Manual compaction at level-0 from '!journal!8ssoiQbs468WDj8H' @ 72057594037927935 : 1 .. '!journal.pages!TJdbH6XmVK7Am1uh.iUynR24VrDxUxICC' @ 0 : 0; will stop at (end)
-2024/07/24-20:15:02.969 114 Manual compaction at level-1 from '!journal!8ssoiQbs468WDj8H' @ 72057594037927935 : 1 .. '!journal.pages!TJdbH6XmVK7Am1uh.iUynR24VrDxUxICC' @ 0 : 0; will stop at (end)
+2026/12/29-18:39:25.183 6b68 Recovering log #2853
+2026/12/29-18:39:25.189 6b68 Delete type=0 #2853
+2026/12/29-18:39:25.190 6b68 Delete type=3 #2852
+2026/12/29-18:39:52.027 5744 Level-0 table #2857: started
+2026/12/29-18:39:52.032 5744 Level-0 table #2857: 8645 bytes OK
+2026/12/29-18:39:52.037 5744 Delete type=0 #2855
+2026/12/29-18:39:52.085 5744 Manual compaction at level-0 from '!journal!8ssoiQbs468WDj8H' @ 72057594037927935 : 1 .. '!journal.pages!TJdbH6XmVK7Am1uh.iUynR24VrDxUxICC' @ 0 : 0; will stop at (end)
+2026/12/29-18:39:52.085 5744 Manual compaction at level-1 from '!journal!8ssoiQbs468WDj8H' @ 72057594037927935 : 1 .. '!journal.pages!TJdbH6XmVK7Am1uh.iUynR24VrDxUxICC' @ 0 : 0; will stop at '!journal.pages!TJdbH6XmVK7Am1uh.iUynR24VrDxUxICC' @ 35 : 1
+2026/12/29-18:39:52.085 5744 Compacting 1@1 + 1@2 files
+2026/12/29-18:39:52.097 5744 Generated table #2858@1: 6 keys, 8645 bytes
+2026/12/29-18:39:52.097 5744 Compacted 1@1 + 1@2 files => 8645 bytes
+2026/12/29-18:39:52.102 5744 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/29-18:39:52.102 5744 Delete type=2 #2641
+2026/12/29-18:39:52.102 5744 Delete type=2 #2857
+2026/12/29-18:39:52.132 5744 Manual compaction at level-1 from '!journal.pages!TJdbH6XmVK7Am1uh.iUynR24VrDxUxICC' @ 35 : 1 .. '!journal.pages!TJdbH6XmVK7Am1uh.iUynR24VrDxUxICC' @ 0 : 0; will stop at (end)
